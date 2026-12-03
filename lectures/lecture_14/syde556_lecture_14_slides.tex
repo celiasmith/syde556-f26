@@ -100,8 +100,18 @@
 	\end{frame}
 
 	\begin{frame}{Navigating to Goal}
-		\centering
-		\includegraphics[height=0.85\textheight]{media/ssp/s06_body.png}
+		\begin{columns}[c]
+			\column{0.2\textwidth}
+			\centering
+			Single layer MLP, same for each encoding (tried many more).\\[0.75cm]
+			{\small Legend}\\[0.1cm]
+			{\small Up}\\
+			{\small Left}~\includegraphics[width=1.1cm]{media/ssp/s06_i7.png}~{\small Right}\\
+			{\small Down}
+			\column{0.8\textwidth}
+			\centering
+			\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{media/ssp/navigating_goal_rmse.png}
+		\end{columns}
 	\end{frame}
 
 	\begin{frame}{Good for General ML}
@@ -214,19 +224,16 @@
 
 	\begin{frame}{Cognitive SLAM}
 		\begin{itemize}
-			\item Learns env by end of \SI{20}{\second} path, full spiking
+			\item Learns env by end of \SI{60}{\second} path, full spiking
 			\item Scaling up; symbols `over' space
 		\end{itemize}
 		\centering
-		\includegraphics[height=0.68\textheight]{media/ssp/s19_i1.png}
+		\includegraphics[width=0.85\textwidth,height=0.68\textheight,keepaspectratio]{media/ssp/slam_env_queries.png}
 	\end{frame}
 
 	\begin{frame}{Cognitive SLAM}
-		\begin{itemize}
-			\item Learns maps in LTM bound to position
-		\end{itemize}
 		\centering
-		\includegraphics[height=0.72\textheight]{media/ssp/s20_i1.png}
+		\includegraphics[width=\textwidth,height=0.92\textheight,keepaspectratio]{media/ssp/slam_estimates.png}
 	\end{frame}
 
 	\begin{frame}{Navigation Network}
@@ -251,7 +258,7 @@
 			\item Background: Kernel Density Estimators
 		\end{itemize}
 		\vspace{0.3cm}
-		\begin{columns}[c]
+		\begin{columns}[c,onlytextwidth]
 			\column{0.35\textwidth}
 			\begin{itemize}
 				\setlength{\itemsep}{1.1cm}
